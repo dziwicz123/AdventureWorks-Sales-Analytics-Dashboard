@@ -1,35 +1,35 @@
 # AdventureWorks Sales Analytics Dashboard
 
-Projekt przedstawia interaktywny dashboard sprzedażowy wykonany w **Microsoft Power BI** na podstawie hurtowni danych **AdventureWorksDW2025**.
+This project presents an interactive sales analytics dashboard created in **Microsoft Power BI** using the **AdventureWorksDW2025** data warehouse.
 
-Dashboard został podłączony bezpośrednio do bazy danych SQL Server. Dane zostały przygotowane za pomocą widoków SQL, a następnie wykorzystane w Power BI do stworzenia modelu danych, miar DAX oraz interaktywnych wizualizacji.
+The dashboard was connected directly to a **SQL Server** database. The data was prepared with SQL views and then used in Power BI to build the data model, DAX measures, and interactive visualizations.
 
-Repozytorium projektu: **AdventureWorks-Sales-Analytics-Dashboard**
-
----
-
-## Cel projektu
-
-Celem projektu było stworzenie kompletnego raportu Business Intelligence, który pozwala analizować sprzedaż, produkty, klientów oraz trendy czasowe na podstawie danych z hurtowni AdventureWorksDW2025.
-
-Dashboard umożliwia analizę między innymi:
-
-- całkowitej sprzedaży,
-- zysku brutto,
-- marży brutto,
-- liczby zamówień,
-- liczby klientów,
-- średniej wartości zamówienia,
-- sprzedaży według kraju,
-- sprzedaży według kategorii i podkategorii produktów,
-- produktów o najniższej marży,
-- struktury klientów,
-- sezonowości sprzedaży,
-- zmian sprzedaży rok do roku.
+Project repository: **AdventureWorks-Sales-Analytics-Dashboard**
 
 ---
 
-## Wykorzystane technologie
+## Project Objective
+
+The goal of this project was to create a complete Business Intelligence report for analyzing sales, products, customers, and time-based trends using data from the AdventureWorksDW2025 data warehouse.
+
+The dashboard allows users to analyze:
+
+- total sales,
+- gross profit,
+- gross margin,
+- number of orders,
+- number of customers,
+- average order value,
+- sales by country,
+- sales by product category and subcategory,
+- low-margin products,
+- customer structure,
+- sales seasonality,
+- year-over-year sales changes.
+
+---
+
+## Technologies Used
 
 - Microsoft Power BI
 - SQL Server
@@ -41,25 +41,25 @@ Dashboard umożliwia analizę między innymi:
 
 ---
 
-## Źródło danych
+## Data Source
 
-W projekcie wykorzystano bazę danych **AdventureWorksDW2025**.
+The project uses the **AdventureWorksDW2025** database.
 
-Jest to przykładowa hurtownia danych firmy Microsoft, często wykorzystywana do nauki modelowania danych, analizy biznesowej i raportowania BI.
+AdventureWorksDW2025 is a sample Microsoft data warehouse commonly used for learning data modeling, business intelligence, and reporting.
 
-Dashboard został podłączony bezpośrednio do bazy danych SQL Server. Na potrzeby raportu utworzono własne widoki SQL w schemacie `bi`, które upraszczają strukturę danych i przygotowują ją do analizy w Power BI.
+The dashboard was connected directly to the SQL Server database. For reporting purposes, custom SQL views were created in the `bi` schema to simplify the data structure and prepare the data for analysis in Power BI.
 
 ---
 
-## Model danych
+## Data Model
 
-Dane zostały przygotowane w formie modelu analitycznego opartego na tabeli faktów sprzedaży oraz tabelach wymiarów.
+The data was prepared as an analytical model based on a sales fact table and multiple dimension tables.
 
-Główna tabela faktów:
+Main fact table:
 
 - `FactInternetSales`
 
-Główne tabele wymiarów:
+Main dimension tables:
 
 - `DimDate`
 - `DimCustomer`
@@ -70,34 +70,34 @@ Główne tabele wymiarów:
 - `DimPromotion`
 - `DimCurrency`
 
-Przykładowy układ modelu danych:
+Example database model layout:
 
 ![Database Model](images/database-model.png)
 
 ---
 
-## Struktura dashboardu
+## Dashboard Structure
 
-Raport składa się z czterech głównych stron:
+The report consists of four main pages:
 
 1. **Executive Summary**
 2. **Product Analysis**
 3. **Customer Analysis**
 4. **Time Analysis**
 
-Każda strona zawiera filtry umożliwiające analizę danych według:
+Each page includes filters that allow the user to analyze the data by:
 
-- roku,
-- kategorii produktu,
-- kraju sprzedaży.
+- year,
+- product category,
+- sales territory country.
 
 ---
 
 ## 1. Executive Summary
 
-Strona **Executive Summary** prezentuje najważniejsze wskaźniki biznesowe w jednym widoku.
+The **Executive Summary** page presents the most important business KPIs in one view.
 
-Zawiera między innymi:
+It includes:
 
 - Total Sales,
 - Gross Profit,
@@ -105,10 +105,10 @@ Zawiera między innymi:
 - Total Orders,
 - Total Customers,
 - Average Order Value,
-- sprzedaż według kraju,
-- sprzedaż według kategorii produktu,
-- trend sprzedaży w czasie,
-- Top 10 produktów według sprzedaży.
+- sales by country,
+- sales by product category,
+- sales trend over time,
+- Top 10 products by sales.
 
 ![Executive Summary](images/executive-summary.png)
 
@@ -116,15 +116,15 @@ Zawiera między innymi:
 
 ## 2. Product Analysis
 
-Strona **Product Analysis** skupia się na analizie produktów, kategorii oraz marży.
+The **Product Analysis** page focuses on product performance, categories, subcategories, and margins.
 
-Zawiera między innymi:
+It includes:
 
-- sprzedaż według kategorii produktu,
-- sprzedaż według podkategorii produktu,
-- udział kategorii w sprzedaży,
-- analizę marży brutto,
-- tabelę produktów o niskiej marży.
+- sales by product category,
+- sales by product subcategory,
+- sales share by category,
+- gross margin analysis,
+- low-margin products table.
 
 ![Product Analysis](images/product-analysis.png)
 
@@ -132,16 +132,16 @@ Zawiera między innymi:
 
 ## 3. Customer Analysis
 
-Strona **Customer Analysis** przedstawia analizę klientów oraz ich wpływu na sprzedaż.
+The **Customer Analysis** page presents customer-related insights and their contribution to sales.
 
-Zawiera między innymi:
+It includes:
 
-- liczbę klientów,
-- liczbę zamówień,
-- średnią wartość zamówienia,
-- sprzedaż według kraju klienta,
-- sprzedaż według płci,
-- sprzedaż według poziomu wykształcenia.
+- total number of customers,
+- total number of orders,
+- average order value,
+- sales by customer country,
+- sales by gender,
+- sales by education level.
 
 ![Customer Analysis](images/customer-analysis.png)
 
@@ -149,24 +149,24 @@ Zawiera między innymi:
 
 ## 4. Time Analysis
 
-Strona **Time Analysis** służy do analizy sprzedaży w czasie.
+The **Time Analysis** page is used to analyze sales over time.
 
-Zawiera między innymi:
+It includes:
 
 - Sales YTD,
 - Sales Previous Year,
 - Sales YoY %,
-- sezonowość sprzedaży według miesięcy,
-- sprzedaż miesięczną według lat,
-- tabelaryczne porównanie sprzedaży rok do roku.
+- sales seasonality by month,
+- monthly sales by year,
+- year-over-year sales comparison table.
 
 ![Time Analysis](images/time-analysis.png)
 
 ---
 
-## Przykładowe miary DAX
+## Example DAX Measures
 
-W projekcie wykorzystano miary DAX do obliczania najważniejszych wskaźników biznesowych.
+DAX measures were used to calculate the main business indicators in the dashboard.
 
 ### Total Sales
 
@@ -216,60 +216,22 @@ DIVIDE(
 )
 ```
 
----
+## Key Dashboard Features
 
-## Przygotowanie danych w SQL
-
-Na potrzeby raportu utworzono widoki SQL w schemacie `bi`.
-
-Przykładowy widok faktów sprzedaży:
-
-```SQL
-CREATE OR ALTER VIEW bi.vw_FactInternetSales AS
-SELECT
-    SalesOrderNumber,
-    SalesOrderLineNumber,
-    OrderDateKey,
-    DueDateKey,
-    ShipDateKey,
-    CustomerKey,
-    ProductKey,
-    PromotionKey,
-    CurrencyKey,
-    SalesTerritoryKey,
-    OrderQuantity,
-    UnitPrice,
-    ExtendedAmount,
-    DiscountAmount,
-    ProductStandardCost,
-    TotalProductCost,
-    SalesAmount,
-    TaxAmt,
-    Freight,
-    SalesAmount - TotalProductCost AS GrossProfit
-FROM dbo.FactInternetSales;
-```
-
-Widoki zostały następnie zaimportowane do Power BI i wykorzystane do stworzenia modelu danych oraz wizualizacji.
+- Interactive filters for year, product category, and country.
+- Page navigation between report sections.
+- KPI cards with the most important business metrics.
+- Sales analysis by products, customers, and regions.
+- Time trend and seasonality analysis.
+- Year-over-year sales comparison.
+- Identification of low-margin products.
+- Clean visual layout prepared for a BI portfolio project.
 
 ---
 
-## Najważniejsze funkcje dashboardu
+## Repository Structure
 
-- Interaktywne filtry dla roku, kategorii produktu i kraju.
-- Nawigacja między stronami raportu.
-- Karty KPI z najważniejszymi wskaźnikami.
-- Analiza sprzedaży według produktów, klientów i regionów.
-- Analiza trendów czasowych i sezonowości.
-- Porównanie sprzedaży rok do roku.
-- Identyfikacja produktów o niskiej marży.
-- Spójny układ wizualny przygotowany pod prezentację portfolio.
-
----
-
-## Struktura repozytorium
-
-Przykładowa struktura projektu:
+Suggested project structure:
 
 ```text
 AdventureWorks-Sales-Analytics-Dashboard/
@@ -288,18 +250,18 @@ AdventureWorks-Sales-Analytics-Dashboard/
 
 ---
 
-## Jak uruchomić projekt
+## How to Run the Project
 
-1. Pobierz lub przywróć bazę danych **AdventureWorksDW2025** w SQL Server.
-2. Uruchom skrypt SQL `bi_project.sql`, aby utworzyć widoki w schemacie `bi`.
-3. Otwórz plik Power BI `AdventureWorks Sales Analytics Dashboard.pbix`.
-4. W razie potrzeby zmień źródło danych w Power BI:
+1. Download or restore the **AdventureWorksDW2025** database in SQL Server.
+2. Run the `bi_project.sql` script to create views in the `bi` schema.
+3. Open the Power BI file `AdventureWorks Sales Analytics Dashboard.pbix`.
+4. If necessary, update the data source connection in Power BI:
 
 ```text
 Transform data → Data source settings → Change Source
 ```
 
-5. Odśwież dane w raporcie:
+5. Refresh the report data:
 
 ```text
 Home → Refresh
@@ -307,33 +269,12 @@ Home → Refresh
 
 ---
 
-## Wnioski biznesowe
+## Business Insights
 
-Na podstawie dashboardu można zauważyć, że:
+Based on the dashboard, the following insights can be observed:
 
-- największy udział w sprzedaży mają produkty z kategorii **Bikes**,
-- sprzedaż osiągnęła najwyższy poziom w roku 2013,
-- główne rynki sprzedaży to między innymi **United States** oraz **Australia**,
-- część produktów generuje niską marżę i wymaga dodatkowej analizy,
-- analiza klientów pozwala porównać sprzedaż według kraju, płci oraz poziomu wykształcenia.
-
----
-
-## Autor
-
-**Michał Dziwisz**  
-GitHub: [dziwicz123](https://github.com/dziwicz123)
-
----
-
-## Status projektu
-
-Projekt ukończony jako dashboard portfolio BI.
-
-Może zostać dalej rozwijany o dodatkowe analizy, takie jak:
-
-- prognozowanie sprzedaży,
-- analiza koszyka zakupowego,
-- segmentacja klientów,
-- analiza rentowności produktów,
-- bardziej rozbudowane porównania rok do roku.
+- products from the **Bikes** category generate the largest share of total sales,
+- sales reached the highest level in 2013,
+- the strongest sales markets include **United States** and **Australia**,
+- some products generate low margins and require further analysis,
+- customer analysis allows sales comparison by country, gender, and education level.

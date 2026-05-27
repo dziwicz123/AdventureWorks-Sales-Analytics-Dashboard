@@ -126,7 +126,7 @@ It includes:
 - gross margin analysis,
 - low-margin products table.
 
-![Product Analysis](images/product-analysis.png)
+![Product Analysis](images/product_analysis.png)
 
 ---
 
@@ -143,7 +143,7 @@ It includes:
 - sales by gender,
 - sales by education level.
 
-![Customer Analysis](images/customer-analysis.png)
+![Customer Analysis](images/customer_analysis.png)
 
 ---
 
@@ -160,7 +160,7 @@ It includes:
 - monthly sales by year,
 - year-over-year sales comparison table.
 
-![Time Analysis](images/time-analysis.png)
+![Time Analysis](images/time_analysis.png)
 
 ---
 

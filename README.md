@@ -72,7 +72,7 @@ Main dimension tables:
 
 Example database model layout:
 
-![Database Model](images/database-model.png)
+![Database Model](images/data_model.png)
 
 ---
 
@@ -110,7 +110,7 @@ It includes:
 - sales trend over time,
 - Top 10 products by sales.
 
-![Executive Summary](images/executive-summary.png)
+![Executive Summary](images/executive_summary.png)
 
 ---
 
